@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --quiz-primary: #6366f1;
+  --quiz-primary-dark: #4f46e5;
+  --quiz-success: #10b981;
+  --quiz-error: #ef4444;
+  --quiz-warning: #f59e0b;
+}
+
+body {
+  @apply antialiased bg-slate-50 text-slate-800 min-h-screen;
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+/* Vue transition classes */
+.quiz-fade-enter-active,
+.quiz-fade-leave-active {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.quiz-fade-enter-from,
+.quiz-fade-leave-to {
+  opacity: 0;
+  transform: translateX(20px);
+}
